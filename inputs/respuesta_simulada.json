@@ -1,0 +1,35 @@
+{
+  "hallazgos": [
+    {
+      "fuente": "manual_biblioteca_demo",
+      "capitulo": "C01",
+      "cita": "La comparación usa dos series de latencia P95 en milisegundos, con caché y sin caché, bajo el mismo catálogo sintético.",
+      "interpretacion": "Los datos comparan latencia de cola y permiten contrastar las dos configuraciones simuladas."
+    },
+    {
+      "fuente": "manual_biblioteca_demo",
+      "capitulo": "C02",
+      "cita": "A 1000 fichas, el P95 fue de 205 ms sin caché y de 67 ms con caché.",
+      "interpretacion": "En ese escenario, la separación observada es de 138 ms."
+    },
+    {
+      "fuente": "manual_biblioteca_demo",
+      "capitulo": "C03",
+      "cita": "Las mediciones son sintéticas y el ejercicio no incluye dispersión, repeticiones ni pruebas de producción.",
+      "interpretacion": "El resultado no estima un beneficio operativo ni permite concluir que se repetirá en producción."
+    }
+  ],
+  "visual": {
+    "eje_x": "Tamaño del catálogo",
+    "unidad_x": "fichas",
+    "eje_y": "Latencia P95",
+    "unidad_y": "ms",
+    "x_comparado": 1000,
+    "sin_cache": 205,
+    "con_cache": 67,
+    "interpretacion": "Con 1000 fichas, el gráfico tiene un pico de 205 ms sin caché y 67 ms con caché. Sin caché, baja de 134 ms a 112 ms entre 500 y 750 fichas.",
+    "incertidumbre": "La imagen no muestra dispersión ni cantidad de corridas y no identifica la causa del descenso."
+  },
+  "recomendacion": "Comparar ambos modos con múltiples corridas reproducibles antes de elegir una configuración de producción.",
+  "confianza": "media"
+}
